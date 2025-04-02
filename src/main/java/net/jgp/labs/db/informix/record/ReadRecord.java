@@ -6,10 +6,15 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 import net.jgp.labs.db.informix.utils.ConnectionManager;
 import net.jgp.labs.db.informix.utils.PrettyFormatter;
 
 public class ReadRecord {
+  private static Logger log = LoggerFactory.getLogger(
+      ReadRecord.class);
 
   public static void main(String[] args) {
     ReadRecord rr = new ReadRecord();
@@ -80,7 +85,7 @@ public class ReadRecord {
               .getMessage());
       return false;
     }
-    
+
     Statement statement;
     try {
       statement = connection.createStatement();
