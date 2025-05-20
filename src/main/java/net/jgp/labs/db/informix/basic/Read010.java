@@ -104,7 +104,6 @@ public class Read010 {
             itemNum, orderNum, stockNum, manufacturerCode,
             quantity, totalPrice);
       }
-      System.out.println(lineSep);
     } catch (SQLException e) {
       log.error("Error while browsing result set: {}", e
           .getMessage(), e);
@@ -113,6 +112,7 @@ public class Read010 {
       close(connection);
       return false;
     }
+    System.out.println(lineSep);
 
     close(resultSet);
     close(statement);
