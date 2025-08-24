@@ -1,6 +1,6 @@
 This repository contains the Java/JDBC examples, companion to the book:
 
-# minecat
+# lleoblog
 or the Tale of the Apple, the Coffee, and a Great Database
 
 By Jean Georges Perrin
